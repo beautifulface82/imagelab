@@ -40,3 +40,4 @@ work/imagelab-site/
 - `smp-front.jpg` ← `downloads/imagelab_m_smp_after_front.jpg` (사진 영역만 크롭)
 - `lip-ba.jpg` ← `downloads/imagelab_lip_before_after_v1.jpg` (하단 문구 크롭)
 - `brow-recovery.jpg` ← 어머님 복구눈썹(잔흔 교정) 전후 사진 (1639×2048)
+- `smp-hairline-ba.jpg` ← `downloads/imagelab_m_smp_front_ba.jpg` (남자 헤어라인 SMP 정면 전후, 1080×1350)
