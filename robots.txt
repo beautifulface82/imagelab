@@ -1,0 +1,24 @@
+# IMAGE LAB 이미지랩 — 파주 운정 눈썹문신 · SMP 두피문신
+User-agent: *
+Allow: /
+
+# AI 검색·크롤러 허용 (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://beautifulface82.github.io/imagelab/sitemap.xml
