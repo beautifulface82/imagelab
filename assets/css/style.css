@@ -960,3 +960,242 @@ h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
   .site-header, .mobile-cta, .hero-visual { display: none; }
   body { background: #fff; }
 }
+
+/* ==========================================================================
+   Sub pages — SMP · 비레이저 잔흔 교정 · 맞춤 눈썹 · 입술 (2026-12-27)
+   ========================================================================== */
+
+.breadcrumb {
+  background: var(--ivory-3);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 0;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.breadcrumb li { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.breadcrumb li + li::before { content: "›"; color: var(--muted-2); }
+.breadcrumb a { color: var(--muted); font-weight: 600; }
+.breadcrumb a:hover { color: var(--gold); }
+.breadcrumb [aria-current="page"] { color: var(--ink); font-weight: 700; }
+
+.hero--sub { padding: 44px 0 68px; }
+.hero--sub .hero-visual::before { width: min(84%, 420px); }
+.hero-arch--sub { border-radius: 28px; }
+.hero-arch--sub img { border-radius: 18px; }
+.hero-arch--sub .hero-arch__tag {
+  position: static;
+  display: block;
+  width: fit-content;
+  margin: 12px auto 4px;
+  transform: none;
+}
+.hero-arch--sub .hero-arch__cap { display: none; }
+.hero-arch--wide { width: min(100%, 470px); border-radius: 28px; }
+.hero-arch--wide img { aspect-ratio: auto; border-radius: 20px; }
+
+/* Quick answer */
+.answer-card {
+  position: relative;
+  padding: 36px 36px 30px 42px;
+  border-radius: var(--radius);
+  background: var(--ivory-3);
+  border: 1px solid var(--line-gold);
+  box-shadow: var(--shadow-sm);
+}
+.answer-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 30px;
+  bottom: 30px;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, var(--gold), var(--gold-3));
+}
+.answer-card h2 {
+  margin-top: 14px;
+  font-size: clamp(22px, 2.6vw, 30px);
+  line-height: 1.4;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--charcoal);
+}
+.answer-card__lead {
+  margin-top: 14px;
+  max-width: 900px;
+  font-size: 18px;
+  line-height: 1.84;
+  color: #3C352E;
+}
+.answer-card__lead strong { color: var(--charcoal); font-weight: 800; }
+.fact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 32px;
+  margin-top: 26px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.fact-list > div {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px dashed rgba(28, 25, 23, 0.12);
+}
+.fact-list dt {
+  padding-top: 2px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+.fact-list dd { font-size: 15px; line-height: 1.6; color: #3C352E; }
+
+/* Question blocks (GEO/AEO: question H2 + short direct answer) */
+.qa-list { border-top: 1px solid var(--line); }
+.qa-block {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 14px 52px;
+  padding: 38px 0;
+  border-bottom: 1px solid var(--line);
+}
+.qa-block__q {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: clamp(20px, 2.15vw, 25px);
+  line-height: 1.42;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--charcoal);
+}
+.qa-mark {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin-top: 3px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+.qa-block__a { font-size: 17.5px; line-height: 1.84; color: #3C352E; }
+.qa-block__a strong { color: var(--charcoal); font-weight: 800; }
+.qa-points { display: grid; gap: 8px; margin-top: 18px; }
+.qa-points li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: #544C44;
+}
+.qa-points li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.68em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-2);
+}
+
+/* Sub gallery layouts */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.gallery-grid .gallery-item { margin: 0; }
+.gallery-item--wide { grid-column: 1 / -1; }
+.gallery-single { max-width: 640px; margin-inline: auto; }
+.gallery-single .gallery-item { margin: 0; }
+
+/* Service card detail link (index + sub pages) */
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 22px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--gold);
+}
+.service-card__link svg { width: 17px; height: 17px; flex: none; transition: transform .18s ease; }
+.service-card__link:hover { color: #8E6A1C; }
+.service-card__link:hover svg { transform: translateX(3px); }
+
+/* Secondary card link (women's parting SMP) */
+.service-card__sublink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #6F665C;
+}
+.service-card__sublink svg { width: 15px; height: 15px; flex: none; transition: transform .18s ease; }
+.service-card__sublink:hover { color: #8E6A1C; }
+.service-card__sublink:hover svg { transform: translateX(3px); }
+
+/* Cross link pill inside a section head */
+.cross-link { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.cross-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line-gold);
+  background: var(--ivory-3);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--gold);
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+.cross-link a:hover { background: var(--gold); border-color: var(--gold); color: var(--ivory); }
+.cross-link a svg { width: 16px; height: 16px; flex: none; }
+
+/* 3-up other services */
+.services-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@media (max-width: 980px) {
+  .qa-block { grid-template-columns: 1fr; gap: 12px; }
+  .services-grid--3 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .hero--sub { padding: 30px 0 48px; }
+  .hero-arch--wide { width: min(100%, 380px); }
+  .answer-card { padding: 26px 22px 22px 26px; }
+  .answer-card__lead { font-size: 16.5px; }
+  .fact-list { grid-template-columns: 1fr; }
+  .fact-list > div { grid-template-columns: 80px minmax(0, 1fr); gap: 10px; }
+  .qa-block { padding: 28px 0; }
+  .qa-block__a { font-size: 16px; }
+  .gallery-grid { grid-template-columns: 1fr; gap: 16px; }
+  .gallery-grid .gallery-item--wide { grid-column: auto; }
+}
